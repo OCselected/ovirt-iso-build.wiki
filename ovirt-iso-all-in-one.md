@@ -87,8 +87,8 @@
 * 拷贝ks目录及isolinux.cfg文件到ISO目录
 
  ```
- # cp -r /ovirt/ovirt-iso-build/ks /ovirt/ovirt-iso
- # cp /ovirt/ovirt-iso-build/isolinux.cfg /ovirt/ovirt-iso/isolinux/
+ # cp -r /ovirt/ovirt-iso-build/ks /ovirt/oVirt-iso
+ # cp /ovirt/ovirt-iso-build/isolinux.cfg /oVirt/ovirt-iso/isolinux/
  ```
 
 * 制作ISO
