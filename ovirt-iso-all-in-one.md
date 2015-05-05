@@ -81,7 +81,7 @@
 * 拷贝RPM包仓库到ISO目录
 
  ```
- # cp -r /ovirt/iso_dir/* /ovirt/ovirt-iso
+ # cp -r /ovirt/iso_dir/* /ovirt/oVirt-iso
  ```
 
 * 拷贝ks目录及isolinux.cfg文件到ISO目录
