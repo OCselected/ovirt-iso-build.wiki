@@ -88,7 +88,7 @@
 
  ```
  # cp -r /ovirt/ovirt-iso-build/ks /ovirt/oVirt-iso
- # cp /ovirt/ovirt-iso-build/isolinux.cfg /oVirt/ovirt-iso/isolinux/
+ # cp /ovirt/ovirt-iso-build/isolinux.cfg /ovirt/oVirt-iso/isolinux/
  ```
 
 * 制作ISO
