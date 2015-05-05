@@ -75,7 +75,7 @@
 
  ```
  # cd /ovirt/ovirt-iso-build/
- # ./buildinstall
+ # ./buildinstall.sh
  ```
 
 * 拷贝RPM包仓库到ISO目录
