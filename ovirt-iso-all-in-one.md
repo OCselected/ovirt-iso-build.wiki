@@ -48,7 +48,7 @@
 
  ```
  # cd /ovirt
- # git clone 
+ # git clone https://github.com/OCselected/ovirt-iso-build.git
  ```
 
 ### 制作ISO
