@@ -1,0 +1,99 @@
+# oVirt-ISO-ALL-In-One 镜像文件制作流程
+
+## 环境准备
+
+* 服务器1台
+
+  * 内存大于等于8G
+  * 磁盘大于等于500G
+  * 可连接互联网
+
+* CentOS7系统镜像
+
+## 搭建制作环境
+
+* 服务器安装CentOS7系统
+
+* 配置YUM源
+
+  * EPEL源
+
+    ```
+    # yum -y install https://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
+    ```
+
+  * oVirt源
+
+    ```
+    # yum -y install http://resources.ovirt.org/pub/yum-repo/ovirt-release35.rpm
+    ```
+
+* 安装工具包
+
+ ```
+ # yum -y install net-tools yum-utils vim git perl-XML-Simple createrepo lorax
+ ```
+> ######注意
+> lorax需要使用**19.6.51-1**版本
+
+* 创建工作目录
+
+ ```
+ # mkdir /ovirt
+ ```
+
+* Clone github项目到本地
+
+ ```
+ # cd /ovirt
+ # git clone 
+ ```
+
+## 制作ISO
+
+* 准备RPM包目录
+
+ ```
+ # mkdir -p /ovirt/iso_dir/Packages
+ ```
+
+* 下载RPM包
+ 
+ ```
+ # mv /var/lib/rpm{,.bak}
+ # perl /ovirt/ovirt-iso-build/get_packages_list.pl /ovirt/ovirt-iso-build/ovirt-comps.xml | xargs  yumdownloader --resolve --destdir=/ovirt/iso_dir/Packages/
+ # mv /var/lib/rpm{.bak,}
+ ```
+
+* 制作RPM包仓库
+
+ ```
+ # createrepo -g /ovirt/ovirt-iso-build/ovirt-comps.xml /ovirt/iso_dir
+ ```
+
+* 生成ISO目录其它文件
+
+ ```
+ # cd /ovirt/ovirt-iso-build/
+ # ./buildinstall
+ ```
+
+* 拷贝RPM包仓库到ISO目录
+
+ ```
+ # cp -r /ovirt/iso_dir/* /ovirt/ovirt-iso
+ ```
+
+* 拷贝ks目录及isolinux.cfg文件到ISO目录
+
+ ```
+ # cp -r /ovirt/ovirt-iso-build/ks /ovirt/ovirt-iso
+ # cp /ovirt/ovirt-iso-build/isolinux.cfg /ovirt/ovirt-iso/isolinux/
+ ```
+
+* 制作ISO
+ 
+ ```
+ # cd /ovirt/ovirt-iso-build
+ # ./mkisofs.sh
+ ```
