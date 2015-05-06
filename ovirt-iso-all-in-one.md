@@ -64,6 +64,7 @@
  ```
  # mv /var/lib/rpm{,.bak}
  # perl /ovirt/ovirt-iso-build/get_packages_list.pl /ovirt/ovirt-iso-build/ovirt-comps.xml | xargs  yumdownloader --resolve --destdir=/ovirt/iso_dir/Packages/
+ # rm -rf /var/lib/rpm
  # mv /var/lib/rpm{.bak,}
  ```
 
