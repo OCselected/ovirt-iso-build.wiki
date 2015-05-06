@@ -96,7 +96,7 @@
 
 * 检查目录结构
 
-```
+ ```
 # tree -a -L 1 /ovirt/oVirt-iso
 /ovirt/oVirt-iso
 ├── .discinfo
