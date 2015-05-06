@@ -91,7 +91,7 @@
 
  ```
  # cp -r /ovirt/ovirt-iso-build/ks /ovirt/oVirt-iso
- # cp /ovirt/ovirt-iso-build/isolinux.cfg /ovirt/oVirt-iso/isolinux/
+ # cp -f /ovirt/ovirt-iso-build/isolinux.cfg /ovirt/oVirt-iso/isolinux/
  ```
 
 * 检查目录结构
@@ -108,6 +108,8 @@
 ├── Packages
 ├── repodata
 └── .treeinfo
+
+7 directories, 2 files
 ```
 
 * 制作ISO
