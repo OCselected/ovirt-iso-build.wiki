@@ -33,7 +33,7 @@
 * 安装工具包
 
  ```
- # yum -y install net-tools yum-utils vim git perl-XML-Simple createrepo lorax
+ # yum -y install net-tools yum-utils vim git perl-XML-Simple createrepo lorax tree
  ```
 > ######注意
 > lorax需要使用**19.6.51-1**版本
