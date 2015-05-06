@@ -94,6 +94,22 @@
  # cp /ovirt/ovirt-iso-build/isolinux.cfg /ovirt/oVirt-iso/isolinux/
  ```
 
+* 检查目录结构
+
+```
+# tree -a -L 1 /ovirt/oVirt-iso
+/ovirt/oVirt-iso
+├── .discinfo
+├── EFI
+├── images
+├── isolinux
+├── ks
+├── LiveOS
+├── Packages
+├── repodata
+└── .treeinfo
+```
+
 * 制作ISO
  
  ```
