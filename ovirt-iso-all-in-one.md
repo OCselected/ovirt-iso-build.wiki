@@ -30,6 +30,9 @@
     # yum -y install http://resources.ovirt.org/pub/yum-repo/ovirt-release35.rpm
     ```
 
+  > ######注意
+  > 此处也可使用项目中提供的YUM源配置文件
+
 * 安装工具包
 
  ```
