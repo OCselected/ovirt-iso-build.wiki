@@ -77,7 +77,8 @@
  # rm -rf /var/lib/rpm
  # mv /var/lib/rpm{.bak,}
  ```
-
+ > ######注意
+ > 此处如果YUM源不可用，可使用项目中提供的YUM源配置文件（yum.repos.d）
 * 制作RPM包仓库
 
  ```
