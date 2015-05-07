@@ -78,7 +78,9 @@
  # mv /var/lib/rpm{.bak,}
  ```
  > ######注意
- > 此处如果YUM源不可用，可使用项目中提供的YUM源配置文件（yum.repos.d）
+ > * 此处如果YUM源不可用，可使用项目中提供的YUM源配置文件（yum.repos.d）
+ > * RPM包下载完成后需要确认下ovirt-comps.xml中ovirt相关包是否全部下载完成
+
 * 制作RPM包仓库
 
  ```
