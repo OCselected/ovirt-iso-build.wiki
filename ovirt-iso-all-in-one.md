@@ -30,8 +30,8 @@
     # yum -y install http://resources.ovirt.org/pub/yum-repo/ovirt-release35.rpm
     ```
 
-  > ######注意
-  > 此处也可使用项目中提供的YUM源配置文件
+   > ######注意
+   > 此处也可使用项目中提供的YUM源配置文件
 
 * 安装工具包
 
@@ -39,12 +39,13 @@
  # yum -y install net-tools yum-utils vim git perl-XML-Simple createrepo lorax tree
  ```
 > ######注意
-> lorax需要使用**19.6.51-1**版本
+> 确认lorax版本大于等于**19.6.51-1**
 
 * 修改SELinux模式
 
  ```
  # setenforce 0
+ # sed -i "s/^SELINUX.*/SELINUX=permissive/g" /etc/sysconfig/selinux
  ```
 
 * 创建工作目录
@@ -127,3 +128,17 @@
  # cd /ovirt/ovirt-iso-build
  # ./mkisofs.sh
  ```
+
+### 定制化
+
+* 增加RPM包
+
+```
+# vim ovirt-comps.xml
+<packagelist>
+   ...
+   <packagereq type="mandatory">增加的软件包名</packagereq>
+</packagelist>
+```
+> ######注意
+> 增加RPM包时要确保该软件包存放到iso_dir/Packages目录中
