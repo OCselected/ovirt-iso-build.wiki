@@ -16,7 +16,7 @@
 
 * 配置网络（DNS解析）
 
-* 配置YUM源
+* 配置YUM源（CentOS7+EPEL7+oVirt3.5）
 
   * EPEL源
 
